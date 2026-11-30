@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ვინ პირველი?</title>
+    <script src="js/a.js" defer></script>
+    <script src="js/b.js"></script>
+</head>
+<body>
+<main>
+    <h1>ვინ პირველი?</h1>
+    <p>1) b.js -defer არ უწერია და თან მათ შორის რომელსაც defer არ უწერია ყველაზე ზემოთაა <br>
+    2)'inline — body-ში, defer-ით' -defer მხოლოდ src ატრიბუტის წინ მუშაობს <br>
+    3)a.js -defer უწერია და ამიტომ დანარჩენ ორზე გვიან გამოჩნდება ,მაგრამ c.js -ზე ადრე,რადგან head-ში წერია <br>
+    4)c.js- defer უწერია და ყველაზე ქვემოთ წერია</p>
+</main>
+<script defer>
+    console.log('inline — body-ში, defer-ით');
+</script>
+<script src="js/c.js" defer></script>
+</body>
+</html>
